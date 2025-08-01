@@ -1,0 +1,5 @@
+selenium==4.10.0
+Pillow==9.5.0
+requests==2.31.0
+pyautogui==0.9.54
+keyboard==0.13.5
